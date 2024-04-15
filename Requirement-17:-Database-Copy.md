@@ -1,6 +1,6 @@
-Copies a canned database from the given path to a new database with the given [name] and [config].
+Copies a canned database from the given path to a new database with the given `name` and `config`.
 
-The new database will be created at the directory specified in the [config].
+The new database will be created at the directory specified in the `config`.
 
 Example: 
 
