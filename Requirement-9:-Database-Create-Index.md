@@ -16,7 +16,7 @@ Example 1. Data Model
 }
 ```
 
-##SQL++
+## SQL++
 The code to create the index will look something like this:
 
 Example 2. Create index with SQL++
@@ -25,7 +25,7 @@ final config = ValueIndexConfiguration(['type', 'name']);
 await database.createIndex('TypeNameIndex', config);
 ```
 
-##QueryBuilder
+## QueryBuilder
 The code to create the index will look something like this:
 
 Example 3. Create index QueryBuilder
@@ -40,7 +40,7 @@ final index = IndexBuilder.valueIndex(valueIndexItems);
 await database.createIndex('TypeNameIndex', index);
 ```
 
-##Summary
+## Summary
 When planning the indexes you need for your database, remember that while indexes make queries faster, they may also:
 
 Make writes slightly slower, because each index must be updated whenever a document is updated.
