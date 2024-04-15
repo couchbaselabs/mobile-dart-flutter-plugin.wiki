@@ -1,5 +1,7 @@
 Closes this database. Before closing this database, [Replicator]s and change streams are closed.
 
+Example: 
+
 Assume you have a Database instance named 'myDatabase'
 
 ```
