@@ -2,6 +2,7 @@ An object which is able to resolve a [Conflict] between the local and remote ver
 
 Example: 
 
+```
 FutureOr<Document?> resolveConflict(Conflict conflict) {
   // Example conflict resolution logic
   if (conflict.localDocument != null && conflict.remoteDocument != null) {
@@ -16,9 +17,14 @@ FutureOr<Document?> resolveConflict(Conflict conflict) {
     return null;
   }
 }
+```
 
+```
 // Create a ConflictResolver instance using the function
 final resolver = ConflictResolver.from(resolveConflict);
+```
 
+```
 // Now you can use this resolver with your replicator
 config.addCollection(chatMessages, CollectionConfiguration(conflictResolver: resolver));
+```
