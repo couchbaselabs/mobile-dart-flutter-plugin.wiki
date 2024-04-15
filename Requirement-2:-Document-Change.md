@@ -1,12 +1,6 @@
 ```
 void handleDocumentChange(DocumentChange change) {
   print('Change for document with ID: ${change.documentId}');
-  if (change.deleted) {
-    print('Document was deleted');
-  } else {
-    print('Document was modified');
-    print('New document content: ${change.newDocument}');
-  }
 }
 ```
 
