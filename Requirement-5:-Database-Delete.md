@@ -1,4 +1,4 @@
-Closes this database. Before closing this database, [Replicator]s and change streams are closed.
+Closes this database. Before closing this database, `Replicators` and change streams are closed.
 
 Example: 
 
