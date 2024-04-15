@@ -1,4 +1,4 @@
-Creates a configuration for a [Replicator].
+Creates a configuration for a `Replicator`.
 
 Database and Channels are now moved under `CollectionConfiguration`
 
