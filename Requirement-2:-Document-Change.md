@@ -1,4 +1,4 @@
-Returns a [Stream] to be notified of changes to the [Document] with the given [id].
+Returns a [Stream] to be notified of changes to the `Document` with the given `id`.
 
 ```
 void handleDocumentChange(DocumentChange change) {
