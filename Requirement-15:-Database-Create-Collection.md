@@ -1,11 +1,11 @@
 A collection can be thought of as a table in the relational database. Each
-collection belongs to a [Scope], which is simply a namespace, and has a name
-that is unique within its [Scope].
+collection belongs to a `Scope`, which is simply a namespace, and has a name
+that is unique within its `Scope`.
 
-When a new [Database] is created, a default collection named `_default` will
+When a new `Database` is created, a default collection named `_default` will
 be automatically created. The default collection is created under the
 default scope named `_default`. The name of the default collection and scope
-can be referenced using the [Collection.defaultName] and [Scope.defaultName]
+can be referenced using the `Collection.defaultName` and `Scope.defaultName`
 constants.
 
 **Note**: The default collection cannot be deleted.
