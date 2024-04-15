@@ -1,4 +1,4 @@
-Returns the [Document] with the given [id], if it exists.
+Returns the `Document` with the given `id`, if it exists.
 
 Example:
 
