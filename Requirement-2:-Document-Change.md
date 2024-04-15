@@ -1,3 +1,5 @@
+Returns a [Stream] to be notified of changes to the [Document] with the given [id].
+
 ```
 void handleDocumentChange(DocumentChange change) {
   print('Change for document with ID: ${change.documentId}');
@@ -15,7 +17,4 @@ final listenerToken = await myCollection.addDocumentChangeListener(documentId, h
 myCollection.removeChangeListener(listenerToken);
 ```
 
-```
-// Now, whenever there are changes to the document with ID 'example_document_id',
-// the handleDocumentChange function will be called with the respective change information.
-```
+Now, whenever there are changes to the document with ID 'example_document_id', the handleDocumentChange function will be called with the respective change information.
