@@ -1,8 +1,8 @@
-Saves a [document] to this collection, resolving conflicts through [ConcurrencyControl]. 
+Saves a `document` to this collection, resolving conflicts through `ConcurrencyControl`. 
 
 When write operations are executed concurrently, the last writer will win by default. In this case the result is always `true`.
 
-To fail on conflict instead, pass [ConcurrencyControl.failOnConflict] to [concurrencyControl]. In this case, if the document could not be saved the result is `false`. On success it is `true`.
+To fail on conflict instead, pass `ConcurrencyControl.failOnConflict` to `concurrencyControl`. In this case, if the document could not be saved the result is `false`. On success it is `true`.
 
 Example: 
 
