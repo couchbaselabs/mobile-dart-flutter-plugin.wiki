@@ -1,3 +1,5 @@
+Configuration of the [ConsoleLogger], [FileLogger] and a custom [Logger].
+
 You should use console logs as your first source of diagnostic information. If the information in the default logging level is insufficient you can focus it on database errors and generate more verbose messages:  
 
 1. debug → Extremely detailed messages, only written by debug builds of CBL.
