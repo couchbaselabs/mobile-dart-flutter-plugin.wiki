@@ -43,6 +43,7 @@ await database.createIndex('TypeNameIndex', index);
 ## Summary
 When planning the indexes you need for your database, remember that while indexes make queries faster, they may also:
 
-Make writes slightly slower, because each index must be updated whenever a document is updated.
-Make your Couchbase Lite database slightly larger.
+- Make writes slightly slower, because each index must be updated whenever a document is updated.
+- Make your Couchbase Lite database slightly larger.
+
 So too many indexes may hurt performance. Optimal performance depends on designing and creating the right indexes to go along with your queries.
