@@ -1,6 +1,6 @@
 This method opens a Couchbase Lite database asynchronously with the given name and configuration. It executes the current isolate. If the database does not yet exist, it will be created.
 
-Note: `databaseName` is just a name of database inside the couchbase lite not on the syncgateway so there's no issue if `databaseName` is not the same with syncgateway name.
+Note: This is needed to setup if we use the plugin in mobile side. 
 
 Example:
 
